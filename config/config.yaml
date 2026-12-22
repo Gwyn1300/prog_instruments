@@ -1,0 +1,4 @@
+defaults:
+  parser_tests: base
+  diagnostics: base
+  environments: dev

@@ -1,0 +1,10 @@
+environment: prod
+
+parser_tests:
+  execution:
+    max_failures: 1
+
+diagnostics:
+  verbosity: 0
+  show_locals: false
+  traceback: short
