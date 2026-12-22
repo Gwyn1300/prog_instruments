@@ -1,0 +1,6 @@
+environment: dev
+
+diagnostics:
+  verbosity: 2
+  show_locals: true
+  traceback: long
