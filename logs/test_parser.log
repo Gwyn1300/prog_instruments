@@ -1,0 +1,1722 @@
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_valid_programs_are_parsed[]: {'source': ''}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_valid_programs_are_parsed[]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка корректной программы: ''
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: ''
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 1
+2026-12-22 12:54:53 | INFO     | test_parser | Анализ программы завершён успешно.
+2026-12-22 12:54:53 | INFO     | test_parser | Корректная программа успешно обработана.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_valid_programs_are_parsed[]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_valid_programs_are_parsed[int x;]: {'source': 'int x;'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_valid_programs_are_parsed[int x;]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка корректной программы: 'int x;'
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'int x;'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 4
+2026-12-22 12:54:53 | INFO     | test_parser | Анализ программы завершён успешно.
+2026-12-22 12:54:53 | INFO     | test_parser | Корректная программа успешно обработана.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_valid_programs_are_parsed[int x;]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_valid_programs_are_parsed[float x;]: {'source': 'float x;'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_valid_programs_are_parsed[float x;]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка корректной программы: 'float x;'
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'float x;'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 4
+2026-12-22 12:54:53 | INFO     | test_parser | Анализ программы завершён успешно.
+2026-12-22 12:54:53 | INFO     | test_parser | Корректная программа успешно обработана.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_valid_programs_are_parsed[float x;]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_valid_programs_are_parsed[string name;]: {'source': 'string name;'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_valid_programs_are_parsed[string name;]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка корректной программы: 'string name;'
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'string name;'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 4
+2026-12-22 12:54:53 | INFO     | test_parser | Анализ программы завершён успешно.
+2026-12-22 12:54:53 | INFO     | test_parser | Корректная программа успешно обработана.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_valid_programs_are_parsed[string name;]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_valid_programs_are_parsed[int x = 10;]: {'source': 'int x = 10;'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_valid_programs_are_parsed[int x = 10;]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка корректной программы: 'int x = 10;'
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'int x = 10;'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 6
+2026-12-22 12:54:53 | INFO     | test_parser | Анализ программы завершён успешно.
+2026-12-22 12:54:53 | INFO     | test_parser | Корректная программа успешно обработана.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_valid_programs_are_parsed[int x = 10;]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_valid_programs_are_parsed[float x = 2.5;]: {'source': 'float x = 2.5;'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_valid_programs_are_parsed[float x = 2.5;]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка корректной программы: 'float x = 2.5;'
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'float x = 2.5;'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 6
+2026-12-22 12:54:53 | INFO     | test_parser | Анализ программы завершён успешно.
+2026-12-22 12:54:53 | INFO     | test_parser | Корректная программа успешно обработана.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_valid_programs_are_parsed[float x = 2.5;]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_valid_programs_are_parsed[string name = "Alex";]: {'source': 'string name = "Alex";'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_valid_programs_are_parsed[string name = "Alex";]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка корректной программы: 'string name = "Alex";'
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'string name = "Alex";'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 6
+2026-12-22 12:54:53 | INFO     | test_parser | Анализ программы завершён успешно.
+2026-12-22 12:54:53 | INFO     | test_parser | Корректная программа успешно обработана.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_valid_programs_are_parsed[string name = "Alex";]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_valid_programs_are_parsed[const MAX = 100;]: {'source': 'const MAX = 100;'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_valid_programs_are_parsed[const MAX = 100;]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка корректной программы: 'const MAX = 100;'
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'const MAX = 100;'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 6
+2026-12-22 12:54:53 | INFO     | test_parser | Анализ программы завершён успешно.
+2026-12-22 12:54:53 | INFO     | test_parser | Корректная программа успешно обработана.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_valid_programs_are_parsed[const MAX = 100;]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_valid_programs_are_parsed[const PI = 3.14;]: {'source': 'const PI = 3.14;'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_valid_programs_are_parsed[const PI = 3.14;]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка корректной программы: 'const PI = 3.14;'
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'const PI = 3.14;'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 6
+2026-12-22 12:54:53 | INFO     | test_parser | Анализ программы завершён успешно.
+2026-12-22 12:54:53 | INFO     | test_parser | Корректная программа успешно обработана.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_valid_programs_are_parsed[const PI = 3.14;]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_valid_programs_are_parsed[const NAME = "Alex";]: {'source': 'const NAME = "Alex";'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_valid_programs_are_parsed[const NAME = "Alex";]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка корректной программы: 'const NAME = "Alex";'
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'const NAME = "Alex";'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 6
+2026-12-22 12:54:53 | INFO     | test_parser | Анализ программы завершён успешно.
+2026-12-22 12:54:53 | INFO     | test_parser | Корректная программа успешно обработана.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_valid_programs_are_parsed[const NAME = "Alex";]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_valid_programs_are_parsed[int x = 1 + 2;]: {'source': 'int x = 1 + 2;'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_valid_programs_are_parsed[int x = 1 + 2;]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка корректной программы: 'int x = 1 + 2;'
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'int x = 1 + 2;'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 8
+2026-12-22 12:54:53 | INFO     | test_parser | Анализ программы завершён успешно.
+2026-12-22 12:54:53 | INFO     | test_parser | Корректная программа успешно обработана.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_valid_programs_are_parsed[int x = 1 + 2;]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_valid_programs_are_parsed[int x = 5 - 2;]: {'source': 'int x = 5 - 2;'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_valid_programs_are_parsed[int x = 5 - 2;]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка корректной программы: 'int x = 5 - 2;'
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'int x = 5 - 2;'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 8
+2026-12-22 12:54:53 | INFO     | test_parser | Анализ программы завершён успешно.
+2026-12-22 12:54:53 | INFO     | test_parser | Корректная программа успешно обработана.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_valid_programs_are_parsed[int x = 5 - 2;]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_valid_programs_are_parsed[int x = 3 * 4;]: {'source': 'int x = 3 * 4;'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_valid_programs_are_parsed[int x = 3 * 4;]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка корректной программы: 'int x = 3 * 4;'
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'int x = 3 * 4;'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 8
+2026-12-22 12:54:53 | INFO     | test_parser | Анализ программы завершён успешно.
+2026-12-22 12:54:53 | INFO     | test_parser | Корректная программа успешно обработана.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_valid_programs_are_parsed[int x = 3 * 4;]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_valid_programs_are_parsed[int x = 2 + 3 * 4;]: {'source': 'int x = 2 + 3 * 4;'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_valid_programs_are_parsed[int x = 2 + 3 * 4;]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка корректной программы: 'int x = 2 + 3 * 4;'
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'int x = 2 + 3 * 4;'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 10
+2026-12-22 12:54:53 | INFO     | test_parser | Анализ программы завершён успешно.
+2026-12-22 12:54:53 | INFO     | test_parser | Корректная программа успешно обработана.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_valid_programs_are_parsed[int x = 2 + 3 * 4;]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_valid_programs_are_parsed[int x = (2 + 3) * 4;]: {'source': 'int x = (2 + 3) * 4;'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_valid_programs_are_parsed[int x = (2 + 3) * 4;]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка корректной программы: 'int x = (2 + 3) * 4;'
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'int x = (2 + 3) * 4;'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 12
+2026-12-22 12:54:53 | INFO     | test_parser | Анализ программы завершён успешно.
+2026-12-22 12:54:53 | INFO     | test_parser | Корректная программа успешно обработана.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_valid_programs_are_parsed[int x = (2 + 3) * 4;]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_valid_programs_are_parsed[int x = -10;]: {'source': 'int x = -10;'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_valid_programs_are_parsed[int x = -10;]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка корректной программы: 'int x = -10;'
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'int x = -10;'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 7
+2026-12-22 12:54:53 | INFO     | test_parser | Анализ программы завершён успешно.
+2026-12-22 12:54:53 | INFO     | test_parser | Корректная программа успешно обработана.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_valid_programs_are_parsed[int x = -10;]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_valid_programs_are_parsed[int x = --10;]: {'source': 'int x = --10;'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_valid_programs_are_parsed[int x = --10;]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка корректной программы: 'int x = --10;'
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'int x = --10;'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 8
+2026-12-22 12:54:53 | INFO     | test_parser | Анализ программы завершён успешно.
+2026-12-22 12:54:53 | INFO     | test_parser | Корректная программа успешно обработана.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_valid_programs_are_parsed[int x = --10;]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_valid_programs_are_parsed[{}]: {'source': '{}'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_valid_programs_are_parsed[{}]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка корректной программы: '{}'
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: '{}'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 3
+2026-12-22 12:54:53 | INFO     | test_parser | Анализ программы завершён успешно.
+2026-12-22 12:54:53 | INFO     | test_parser | Корректная программа успешно обработана.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_valid_programs_are_parsed[{}]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_valid_programs_are_parsed[{ int x; }]: {'source': '{ int x; }'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_valid_programs_are_parsed[{ int x; }]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка корректной программы: '{ int x; }'
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: '{ int x; }'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 6
+2026-12-22 12:54:53 | INFO     | test_parser | Анализ программы завершён успешно.
+2026-12-22 12:54:53 | INFO     | test_parser | Корректная программа успешно обработана.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_valid_programs_are_parsed[{ int x; }]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_valid_programs_are_parsed[{ int x = 10; }]: {'source': '{ int x = 10; }'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_valid_programs_are_parsed[{ int x = 10; }]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка корректной программы: '{ int x = 10; }'
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: '{ int x = 10; }'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 8
+2026-12-22 12:54:53 | INFO     | test_parser | Анализ программы завершён успешно.
+2026-12-22 12:54:53 | INFO     | test_parser | Корректная программа успешно обработана.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_valid_programs_are_parsed[{ int x = 10; }]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_valid_programs_are_parsed[{ int x = 10; { int y = 20; } }]: {'source': '{ int x = 10; { int y = 20; } }'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_valid_programs_are_parsed[{ int x = 10; { int y = 20; } }]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка корректной программы: '{ int x = 10; { int y = 20; } }'
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: '{ int x = 10; { int y = 20; } }'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 15
+2026-12-22 12:54:53 | INFO     | test_parser | Анализ программы завершён успешно.
+2026-12-22 12:54:53 | INFO     | test_parser | Корректная программа успешно обработана.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_valid_programs_are_parsed[{ int x = 10; { int y = 20; } }]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_valid_programs_are_parsed[if (1 > 0) { int x = 10; }]: {'source': 'if (1 > 0) { int x = 10; }'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_valid_programs_are_parsed[if (1 > 0) { int x = 10; }]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка корректной программы: 'if (1 > 0) { int x = 10; }'
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'if (1 > 0) { int x = 10; }'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 14
+2026-12-22 12:54:53 | INFO     | test_parser | Анализ программы завершён успешно.
+2026-12-22 12:54:53 | INFO     | test_parser | Корректная программа успешно обработана.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_valid_programs_are_parsed[if (1 > 0) { int x = 10; }]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_valid_programs_are_parsed[if (1 > 0) { int x = 10; } else { int y = 20; }]: {'source': 'if (1 > 0) { int x = 10; } else { int y = 20; }'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_valid_programs_are_parsed[if (1 > 0) { int x = 10; } else { int y = 20; }]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка корректной программы: 'if (1 > 0) { int x = 10; } else { int y = 20; }'
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'if (1 > 0) { int x = 10; } else { int y = 20; }'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 22
+2026-12-22 12:54:53 | INFO     | test_parser | Анализ программы завершён успешно.
+2026-12-22 12:54:53 | INFO     | test_parser | Корректная программа успешно обработана.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_valid_programs_are_parsed[if (1 > 0) { int x = 10; } else { int y = 20; }]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_valid_programs_are_parsed[if ((1 > 0) and (2 < 3)) { int x = 10; }]: {'source': 'if ((1 > 0) and (2 < 3)) { int x = 10; }'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_valid_programs_are_parsed[if ((1 > 0) and (2 < 3)) { int x = 10; }]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка корректной программы: 'if ((1 > 0) and (2 < 3)) { int x = 10; }'
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'if ((1 > 0) and (2 < 3)) { int x = 10; }'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 22
+2026-12-22 12:54:53 | INFO     | test_parser | Анализ программы завершён успешно.
+2026-12-22 12:54:53 | INFO     | test_parser | Корректная программа успешно обработана.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_valid_programs_are_parsed[if ((1 > 0) and (2 < 3)) { int x = 10; }]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_valid_programs_are_parsed[int x; input(x);]: {'source': 'int x; input(x);'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_valid_programs_are_parsed[int x; input(x);]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка корректной программы: 'int x; input(x);'
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'int x; input(x);'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 9
+2026-12-22 12:54:53 | INFO     | test_parser | Анализ программы завершён успешно.
+2026-12-22 12:54:53 | INFO     | test_parser | Корректная программа успешно обработана.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_valid_programs_are_parsed[int x; input(x);]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_valid_programs_are_parsed[print("Hello");]: {'source': 'print("Hello");'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_valid_programs_are_parsed[print("Hello");]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка корректной программы: 'print("Hello");'
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'print("Hello");'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 6
+2026-12-22 12:54:53 | INFO     | test_parser | Анализ программы завершён успешно.
+2026-12-22 12:54:53 | INFO     | test_parser | Корректная программа успешно обработана.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_valid_programs_are_parsed[print("Hello");]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_valid_programs_are_parsed[while (1 < 10) { int x = 5; }]: {'source': 'while (1 < 10) { int x = 5; }'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_valid_programs_are_parsed[while (1 < 10) { int x = 5; }]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка корректной программы: 'while (1 < 10) { int x = 5; }'
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'while (1 < 10) { int x = 5; }'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 14
+2026-12-22 12:54:53 | INFO     | test_parser | Анализ программы завершён успешно.
+2026-12-22 12:54:53 | INFO     | test_parser | Корректная программа успешно обработана.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_valid_programs_are_parsed[while (1 < 10) { int x = 5; }]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_valid_programs_are_parsed[int x = 0; while (x < 10) { x = x + 1; }]: {'source': 'int x = 0; while (x < 10) { x = x + 1; }'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_valid_programs_are_parsed[int x = 0; while (x < 10) { x = x + 1; }]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка корректной программы: 'int x = 0; while (x < 10) { x = x + 1; }'
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'int x = 0; while (x < 10) { x = x + 1; }'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 20
+2026-12-22 12:54:53 | INFO     | test_parser | Анализ программы завершён успешно.
+2026-12-22 12:54:53 | INFO     | test_parser | Корректная программа успешно обработана.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_valid_programs_are_parsed[int x = 0; while (x < 10) { x = x + 1; }]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_invalid_syntax_is_rejected[int x = 10-ParserError]: {'source': 'int x = 10', 'error_type': <class 'parser.errors.ParserError'>}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_invalid_syntax_is_rejected[int x = 10-ParserError]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка отклонения некорректной программы: 'int x = 10'
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'int x = 10'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 5
+2026-12-22 12:54:53 | ERROR    | test_parser | Ошибка при выполнении анализа программы.
+Traceback (most recent call last):
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\test_parser.py", line 129, in parse
+    result = parser.parse_program()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 121, in parse_program
+    self.parse_statement_list()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 146, in parse_statement_list
+    self.parse_statement()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 162, in parse_statement
+    self.parse_declaration()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 194, in parse_declaration
+    self.parse_variable_declaration()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 539, in parse_variable_declaration
+    self.expect(";")
+    ~~~~~~~~~~~^^^^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 97, in expect
+    raise ParserError(
+    ...<3 lines>...
+    )
+parser.errors.ParserError: Синтаксическая ошибка: Ожидалось ';', получено '' (строка 1, столбец 11)
+2026-12-22 12:54:53 | INFO     | test_parser | Некорректная программа отклонена ожидаемой ошибкой: ParserError
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_invalid_syntax_is_rejected[int x = 10-ParserError]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_invalid_syntax_is_rejected[int ;-ParserError]: {'source': 'int ;', 'error_type': <class 'parser.errors.ParserError'>}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_invalid_syntax_is_rejected[int ;-ParserError]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка отклонения некорректной программы: 'int ;'
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'int ;'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 3
+2026-12-22 12:54:53 | ERROR    | test_parser | Ошибка при выполнении анализа программы.
+Traceback (most recent call last):
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\test_parser.py", line 129, in parse
+    result = parser.parse_program()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 121, in parse_program
+    self.parse_statement_list()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 146, in parse_statement_list
+    self.parse_statement()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 162, in parse_statement
+    self.parse_declaration()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 194, in parse_declaration
+    self.parse_variable_declaration()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 489, in parse_variable_declaration
+    token = self.expect_type(TokenType.IDENTIFIER)
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 112, in expect_type
+    raise ParserError(
+    ...<4 lines>...
+    )
+parser.errors.ParserError: Синтаксическая ошибка: Ожидался токен типа IDENTIFIER, получен DELIMITER (';') (строка 1, столбец 5)
+2026-12-22 12:54:53 | INFO     | test_parser | Некорректная программа отклонена ожидаемой ошибкой: ParserError
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_invalid_syntax_is_rejected[int ;-ParserError]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_invalid_syntax_is_rejected[int x = ;-ParserError]: {'source': 'int x = ;', 'error_type': <class 'parser.errors.ParserError'>}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_invalid_syntax_is_rejected[int x = ;-ParserError]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка отклонения некорректной программы: 'int x = ;'
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'int x = ;'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 5
+2026-12-22 12:54:53 | ERROR    | test_parser | Ошибка при выполнении анализа программы.
+Traceback (most recent call last):
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\test_parser.py", line 129, in parse
+    result = parser.parse_program()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 121, in parse_program
+    self.parse_statement_list()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 146, in parse_statement_list
+    self.parse_statement()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 162, in parse_statement
+    self.parse_declaration()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 194, in parse_declaration
+    self.parse_variable_declaration()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 506, in parse_variable_declaration
+    expression_type = self.parse_expression()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 857, in parse_expression
+    result_type = self.parse_and_expression()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 830, in parse_and_expression
+    result_type = self.parse_not_expression()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 826, in parse_not_expression
+    return self.parse_comparison()
+           ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 770, in parse_comparison
+    result_type = self.parse_additive()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 740, in parse_additive
+    result_type = self.parse_term()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 708, in parse_term
+    result_type = self.parse_unary()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 704, in parse_unary
+    return self.parse_primary()
+           ~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 674, in parse_primary
+    raise ParserError(
+    ...<3 lines>...
+    )
+parser.errors.ParserError: Синтаксическая ошибка: Ожидалось выражение, получено ';' (строка 1, столбец 9)
+2026-12-22 12:54:53 | INFO     | test_parser | Некорректная программа отклонена ожидаемой ошибкой: ParserError
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_invalid_syntax_is_rejected[int x = ;-ParserError]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_invalid_syntax_is_rejected[const MAX = ;-ParserError]: {'source': 'const MAX = ;', 'error_type': <class 'parser.errors.ParserError'>}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_invalid_syntax_is_rejected[const MAX = ;-ParserError]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка отклонения некорректной программы: 'const MAX = ;'
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'const MAX = ;'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 5
+2026-12-22 12:54:53 | ERROR    | test_parser | Ошибка при выполнении анализа программы.
+Traceback (most recent call last):
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\test_parser.py", line 129, in parse
+    result = parser.parse_program()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 121, in parse_program
+    self.parse_statement_list()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 146, in parse_statement_list
+    self.parse_statement()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 162, in parse_statement
+    self.parse_declaration()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 192, in parse_declaration
+    self.parse_constant_declaration()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 570, in parse_constant_declaration
+    expression_type = self.parse_expression()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 857, in parse_expression
+    result_type = self.parse_and_expression()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 830, in parse_and_expression
+    result_type = self.parse_not_expression()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 826, in parse_not_expression
+    return self.parse_comparison()
+           ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 770, in parse_comparison
+    result_type = self.parse_additive()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 740, in parse_additive
+    result_type = self.parse_term()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 708, in parse_term
+    result_type = self.parse_unary()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 704, in parse_unary
+    return self.parse_primary()
+           ~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 674, in parse_primary
+    raise ParserError(
+    ...<3 lines>...
+    )
+parser.errors.ParserError: Синтаксическая ошибка: Ожидалось выражение, получено ';' (строка 1, столбец 13)
+2026-12-22 12:54:53 | INFO     | test_parser | Некорректная программа отклонена ожидаемой ошибкой: ParserError
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_invalid_syntax_is_rejected[const MAX = ;-ParserError]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_invalid_syntax_is_rejected[{ int x;-ParserError]: {'source': '{ int x;', 'error_type': <class 'parser.errors.ParserError'>}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_invalid_syntax_is_rejected[{ int x;-ParserError]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка отклонения некорректной программы: '{ int x;'
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: '{ int x;'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 5
+2026-12-22 12:54:53 | ERROR    | test_parser | Ошибка при выполнении анализа программы.
+Traceback (most recent call last):
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\test_parser.py", line 129, in parse
+    result = parser.parse_program()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 121, in parse_program
+    self.parse_statement_list()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 146, in parse_statement_list
+    self.parse_statement()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 177, in parse_statement
+    self.parse_block()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 408, in parse_block
+    self.expect("}")
+    ~~~~~~~~~~~^^^^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 97, in expect
+    raise ParserError(
+    ...<3 lines>...
+    )
+parser.errors.ParserError: Синтаксическая ошибка: Ожидалось '}', получено '' (строка 1, столбец 9)
+2026-12-22 12:54:53 | INFO     | test_parser | Некорректная программа отклонена ожидаемой ошибкой: ParserError
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_invalid_syntax_is_rejected[{ int x;-ParserError]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_invalid_syntax_is_rejected[}-ParserError]: {'source': '}', 'error_type': <class 'parser.errors.ParserError'>}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_invalid_syntax_is_rejected[}-ParserError]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка отклонения некорректной программы: '}'
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: '}'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 2
+2026-12-22 12:54:53 | ERROR    | test_parser | Ошибка при выполнении анализа программы.
+Traceback (most recent call last):
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\test_parser.py", line 129, in parse
+    result = parser.parse_program()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 121, in parse_program
+    self.parse_statement_list()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 146, in parse_statement_list
+    self.parse_statement()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 183, in parse_statement
+    raise ParserError(
+    ...<3 lines>...
+    )
+parser.errors.ParserError: Синтаксическая ошибка: Неизвестная инструкция: '}' (строка 1, столбец 1)
+2026-12-22 12:54:53 | INFO     | test_parser | Некорректная программа отклонена ожидаемой ошибкой: ParserError
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_invalid_syntax_is_rejected[}-ParserError]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_invalid_syntax_is_rejected[int x = (2 + 3;-ParserError]: {'source': 'int x = (2 + 3;', 'error_type': <class 'parser.errors.ParserError'>}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_invalid_syntax_is_rejected[int x = (2 + 3;-ParserError]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка отклонения некорректной программы: 'int x = (2 + 3;'
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'int x = (2 + 3;'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 9
+2026-12-22 12:54:53 | ERROR    | test_parser | Ошибка при выполнении анализа программы.
+Traceback (most recent call last):
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\test_parser.py", line 129, in parse
+    result = parser.parse_program()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 121, in parse_program
+    self.parse_statement_list()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 146, in parse_statement_list
+    self.parse_statement()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 162, in parse_statement
+    self.parse_declaration()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 194, in parse_declaration
+    self.parse_variable_declaration()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 506, in parse_variable_declaration
+    expression_type = self.parse_expression()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 857, in parse_expression
+    result_type = self.parse_and_expression()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 830, in parse_and_expression
+    result_type = self.parse_not_expression()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 826, in parse_not_expression
+    return self.parse_comparison()
+           ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 770, in parse_comparison
+    result_type = self.parse_additive()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 740, in parse_additive
+    result_type = self.parse_term()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 708, in parse_term
+    result_type = self.parse_unary()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 704, in parse_unary
+    return self.parse_primary()
+           ~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 671, in parse_primary
+    self.expect(")")
+    ~~~~~~~~~~~^^^^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 97, in expect
+    raise ParserError(
+    ...<3 lines>...
+    )
+parser.errors.ParserError: Синтаксическая ошибка: Ожидалось ')', получено ';' (строка 1, столбец 15)
+2026-12-22 12:54:53 | INFO     | test_parser | Некорректная программа отклонена ожидаемой ошибкой: ParserError
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_invalid_syntax_is_rejected[int x = (2 + 3;-ParserError]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_invalid_syntax_is_rejected[int x = 10 + ;-ParserError]: {'source': 'int x = 10 + ;', 'error_type': <class 'parser.errors.ParserError'>}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_invalid_syntax_is_rejected[int x = 10 + ;-ParserError]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка отклонения некорректной программы: 'int x = 10 + ;'
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'int x = 10 + ;'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 7
+2026-12-22 12:54:53 | ERROR    | test_parser | Ошибка при выполнении анализа программы.
+Traceback (most recent call last):
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\test_parser.py", line 129, in parse
+    result = parser.parse_program()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 121, in parse_program
+    self.parse_statement_list()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 146, in parse_statement_list
+    self.parse_statement()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 162, in parse_statement
+    self.parse_declaration()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 194, in parse_declaration
+    self.parse_variable_declaration()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 506, in parse_variable_declaration
+    expression_type = self.parse_expression()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 857, in parse_expression
+    result_type = self.parse_and_expression()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 830, in parse_and_expression
+    result_type = self.parse_not_expression()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 826, in parse_not_expression
+    return self.parse_comparison()
+           ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 770, in parse_comparison
+    result_type = self.parse_additive()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 747, in parse_additive
+    right_type = self.parse_term()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 708, in parse_term
+    result_type = self.parse_unary()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 704, in parse_unary
+    return self.parse_primary()
+           ~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 674, in parse_primary
+    raise ParserError(
+    ...<3 lines>...
+    )
+parser.errors.ParserError: Синтаксическая ошибка: Ожидалось выражение, получено ';' (строка 1, столбец 14)
+2026-12-22 12:54:53 | INFO     | test_parser | Некорректная программа отклонена ожидаемой ошибкой: ParserError
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_invalid_syntax_is_rejected[int x = 10 + ;-ParserError]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_invalid_syntax_is_rejected[int x = 1 < 2 < 3;-ParserError]: {'source': 'int x = 1 < 2 < 3;', 'error_type': <class 'parser.errors.ParserError'>}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_invalid_syntax_is_rejected[int x = 1 < 2 < 3;-ParserError]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка отклонения некорректной программы: 'int x = 1 < 2 < 3;'
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'int x = 1 < 2 < 3;'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 10
+2026-12-22 12:54:53 | ERROR    | test_parser | Ошибка при выполнении анализа программы.
+Traceback (most recent call last):
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\test_parser.py", line 129, in parse
+    result = parser.parse_program()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 121, in parse_program
+    self.parse_statement_list()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 146, in parse_statement_list
+    self.parse_statement()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 162, in parse_statement
+    self.parse_declaration()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 194, in parse_declaration
+    self.parse_variable_declaration()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 523, in parse_variable_declaration
+    raise ParserError(
+    ...<4 lines>...
+    )
+parser.errors.ParserError: Синтаксическая ошибка: Несовместимые типы при объявлении: int и bool (строка 1, столбец 5)
+2026-12-22 12:54:53 | INFO     | test_parser | Некорректная программа отклонена ожидаемой ошибкой: ParserError
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_invalid_syntax_is_rejected[int x = 1 < 2 < 3;-ParserError]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_invalid_syntax_is_rejected[if 1 > 0 { int x = 10; }-ParserError]: {'source': 'if 1 > 0 { int x = 10; }', 'error_type': <class 'parser.errors.ParserError'>}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_invalid_syntax_is_rejected[if 1 > 0 { int x = 10; }-ParserError]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка отклонения некорректной программы: 'if 1 > 0 { int x = 10; }'
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'if 1 > 0 { int x = 10; }'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 12
+2026-12-22 12:54:53 | ERROR    | test_parser | Ошибка при выполнении анализа программы.
+Traceback (most recent call last):
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\test_parser.py", line 129, in parse
+    result = parser.parse_program()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 121, in parse_program
+    self.parse_statement_list()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 146, in parse_statement_list
+    self.parse_statement()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 165, in parse_statement
+    self.parse_if_statement()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 201, in parse_if_statement
+    self.expect("(")
+    ~~~~~~~~~~~^^^^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 97, in expect
+    raise ParserError(
+    ...<3 lines>...
+    )
+parser.errors.ParserError: Синтаксическая ошибка: Ожидалось '(', получено '1' (строка 1, столбец 4)
+2026-12-22 12:54:53 | INFO     | test_parser | Некорректная программа отклонена ожидаемой ошибкой: ParserError
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_invalid_syntax_is_rejected[if 1 > 0 { int x = 10; }-ParserError]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_invalid_syntax_is_rejected[if (1 > 0) int x = 10;-ParserError]: {'source': 'if (1 > 0) int x = 10;', 'error_type': <class 'parser.errors.ParserError'>}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_invalid_syntax_is_rejected[if (1 > 0) int x = 10;-ParserError]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка отклонения некорректной программы: 'if (1 > 0) int x = 10;'
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'if (1 > 0) int x = 10;'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 12
+2026-12-22 12:54:53 | ERROR    | test_parser | Ошибка при выполнении анализа программы.
+Traceback (most recent call last):
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\test_parser.py", line 129, in parse
+    result = parser.parse_program()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 121, in parse_program
+    self.parse_statement_list()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 146, in parse_statement_list
+    self.parse_statement()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 165, in parse_statement
+    self.parse_if_statement()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 230, in parse_if_statement
+    self.parse_block()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 401, in parse_block
+    self.expect("{")
+    ~~~~~~~~~~~^^^^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 97, in expect
+    raise ParserError(
+    ...<3 lines>...
+    )
+parser.errors.ParserError: Синтаксическая ошибка: Ожидалось '{', получено 'int' (строка 1, столбец 12)
+2026-12-22 12:54:53 | INFO     | test_parser | Некорректная программа отклонена ожидаемой ошибкой: ParserError
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_invalid_syntax_is_rejected[if (1 > 0) int x = 10;-ParserError]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_invalid_syntax_is_rejected[input();-ParserError]: {'source': 'input();', 'error_type': <class 'parser.errors.ParserError'>}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_invalid_syntax_is_rejected[input();-ParserError]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка отклонения некорректной программы: 'input();'
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'input();'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 5
+2026-12-22 12:54:53 | ERROR    | test_parser | Ошибка при выполнении анализа программы.
+Traceback (most recent call last):
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\test_parser.py", line 129, in parse
+    result = parser.parse_program()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 121, in parse_program
+    self.parse_statement_list()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 146, in parse_statement_list
+    self.parse_statement()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 171, in parse_statement
+    self.parse_read_statement()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 336, in parse_read_statement
+    token = self.expect_type(TokenType.IDENTIFIER)
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 112, in expect_type
+    raise ParserError(
+    ...<4 lines>...
+    )
+parser.errors.ParserError: Синтаксическая ошибка: Ожидался токен типа IDENTIFIER, получен DELIMITER (')') (строка 1, столбец 7)
+2026-12-22 12:54:53 | INFO     | test_parser | Некорректная программа отклонена ожидаемой ошибкой: ParserError
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_invalid_syntax_is_rejected[input();-ParserError]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_invalid_syntax_is_rejected[print();-ParserError]: {'source': 'print();', 'error_type': <class 'parser.errors.ParserError'>}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_invalid_syntax_is_rejected[print();-ParserError]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка отклонения некорректной программы: 'print();'
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'print();'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 5
+2026-12-22 12:54:53 | ERROR    | test_parser | Ошибка при выполнении анализа программы.
+Traceback (most recent call last):
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\test_parser.py", line 129, in parse
+    result = parser.parse_program()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 121, in parse_program
+    self.parse_statement_list()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 146, in parse_statement_list
+    self.parse_statement()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 174, in parse_statement
+    self.parse_write_statement()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 374, in parse_write_statement
+    self.parse_expression()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 857, in parse_expression
+    result_type = self.parse_and_expression()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 830, in parse_and_expression
+    result_type = self.parse_not_expression()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 826, in parse_not_expression
+    return self.parse_comparison()
+           ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 770, in parse_comparison
+    result_type = self.parse_additive()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 740, in parse_additive
+    result_type = self.parse_term()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 708, in parse_term
+    result_type = self.parse_unary()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 704, in parse_unary
+    return self.parse_primary()
+           ~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 674, in parse_primary
+    raise ParserError(
+    ...<3 lines>...
+    )
+parser.errors.ParserError: Синтаксическая ошибка: Ожидалось выражение, получено ')' (строка 1, столбец 7)
+2026-12-22 12:54:53 | INFO     | test_parser | Некорректная программа отклонена ожидаемой ошибкой: ParserError
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_invalid_syntax_is_rejected[print();-ParserError]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_invalid_syntax_is_rejected[while x < 10 { int y; }-ParserError]: {'source': 'while x < 10 { int y; }', 'error_type': <class 'parser.errors.ParserError'>}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_invalid_syntax_is_rejected[while x < 10 { int y; }-ParserError]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка отклонения некорректной программы: 'while x < 10 { int y; }'
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'while x < 10 { int y; }'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 10
+2026-12-22 12:54:53 | ERROR    | test_parser | Ошибка при выполнении анализа программы.
+Traceback (most recent call last):
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\test_parser.py", line 129, in parse
+    result = parser.parse_program()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 121, in parse_program
+    self.parse_statement_list()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 146, in parse_statement_list
+    self.parse_statement()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 168, in parse_statement
+    self.parse_while_statement()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 281, in parse_while_statement
+    self.expect("(")
+    ~~~~~~~~~~~^^^^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 97, in expect
+    raise ParserError(
+    ...<3 lines>...
+    )
+parser.errors.ParserError: Синтаксическая ошибка: Ожидалось '(', получено 'x' (строка 1, столбец 7)
+2026-12-22 12:54:53 | INFO     | test_parser | Некорректная программа отклонена ожидаемой ошибкой: ParserError
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_invalid_syntax_is_rejected[while x < 10 { int y; }-ParserError]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_expression_result_types[123-int]: {'source': '123', 'expected_type': 'int'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_expression_result_types[123-int]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка типа выражения '123'. Ожидаемый тип: int
+2026-12-22 12:54:53 | DEBUG    | test_parser | Создание парсера для исходного текста: '123'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 2
+2026-12-22 12:54:53 | DEBUG    | test_parser | Экземпляр парсера успешно создан.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Полученный тип выражения: int
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_expression_result_types[123-int]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_expression_result_types[12.5-float]: {'source': '12.5', 'expected_type': 'float'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_expression_result_types[12.5-float]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка типа выражения '12.5'. Ожидаемый тип: float
+2026-12-22 12:54:53 | DEBUG    | test_parser | Создание парсера для исходного текста: '12.5'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 2
+2026-12-22 12:54:53 | DEBUG    | test_parser | Экземпляр парсера успешно создан.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Полученный тип выражения: float
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_expression_result_types[12.5-float]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_expression_result_types["hello"-string]: {'source': '"hello"', 'expected_type': 'string'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_expression_result_types["hello"-string]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка типа выражения '"hello"'. Ожидаемый тип: string
+2026-12-22 12:54:53 | DEBUG    | test_parser | Создание парсера для исходного текста: '"hello"'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 2
+2026-12-22 12:54:53 | DEBUG    | test_parser | Экземпляр парсера успешно создан.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Полученный тип выражения: string
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_expression_result_types["hello"-string]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_expression_result_types[-123-int]: {'source': '-123', 'expected_type': 'int'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_expression_result_types[-123-int]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка типа выражения '-123'. Ожидаемый тип: int
+2026-12-22 12:54:53 | DEBUG    | test_parser | Создание парсера для исходного текста: '-123'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 3
+2026-12-22 12:54:53 | DEBUG    | test_parser | Экземпляр парсера успешно создан.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Полученный тип выражения: int
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_expression_result_types[-123-int]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_expression_result_types[-12.5-float]: {'source': '-12.5', 'expected_type': 'float'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_expression_result_types[-12.5-float]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка типа выражения '-12.5'. Ожидаемый тип: float
+2026-12-22 12:54:53 | DEBUG    | test_parser | Создание парсера для исходного текста: '-12.5'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 3
+2026-12-22 12:54:53 | DEBUG    | test_parser | Экземпляр парсера успешно создан.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Полученный тип выражения: float
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_expression_result_types[-12.5-float]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_expression_result_types[5 * 3-int]: {'source': '5 * 3', 'expected_type': 'int'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_expression_result_types[5 * 3-int]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка типа выражения '5 * 3'. Ожидаемый тип: int
+2026-12-22 12:54:53 | DEBUG    | test_parser | Создание парсера для исходного текста: '5 * 3'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 4
+2026-12-22 12:54:53 | DEBUG    | test_parser | Экземпляр парсера успешно создан.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Полученный тип выражения: int
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_expression_result_types[5 * 3-int]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_expression_result_types[2.5 * 3.5-float]: {'source': '2.5 * 3.5', 'expected_type': 'float'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_expression_result_types[2.5 * 3.5-float]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка типа выражения '2.5 * 3.5'. Ожидаемый тип: float
+2026-12-22 12:54:53 | DEBUG    | test_parser | Создание парсера для исходного текста: '2.5 * 3.5'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 4
+2026-12-22 12:54:53 | DEBUG    | test_parser | Экземпляр парсера успешно создан.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Полученный тип выражения: float
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_expression_result_types[2.5 * 3.5-float]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_expression_result_types[10 / 2-float]: {'source': '10 / 2', 'expected_type': 'float'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_expression_result_types[10 / 2-float]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка типа выражения '10 / 2'. Ожидаемый тип: float
+2026-12-22 12:54:53 | DEBUG    | test_parser | Создание парсера для исходного текста: '10 / 2'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 4
+2026-12-22 12:54:53 | DEBUG    | test_parser | Экземпляр парсера успешно создан.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Полученный тип выражения: float
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_expression_result_types[10 / 2-float]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_expression_result_types[5 + 3-int]: {'source': '5 + 3', 'expected_type': 'int'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_expression_result_types[5 + 3-int]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка типа выражения '5 + 3'. Ожидаемый тип: int
+2026-12-22 12:54:53 | DEBUG    | test_parser | Создание парсера для исходного текста: '5 + 3'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 4
+2026-12-22 12:54:53 | DEBUG    | test_parser | Экземпляр парсера успешно создан.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Полученный тип выражения: int
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_expression_result_types[5 + 3-int]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_expression_result_types[2.5 + 3.5-float]: {'source': '2.5 + 3.5', 'expected_type': 'float'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_expression_result_types[2.5 + 3.5-float]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка типа выражения '2.5 + 3.5'. Ожидаемый тип: float
+2026-12-22 12:54:53 | DEBUG    | test_parser | Создание парсера для исходного текста: '2.5 + 3.5'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 4
+2026-12-22 12:54:53 | DEBUG    | test_parser | Экземпляр парсера успешно создан.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Полученный тип выражения: float
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_expression_result_types[2.5 + 3.5-float]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_expression_result_types[5 - 3-int]: {'source': '5 - 3', 'expected_type': 'int'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_expression_result_types[5 - 3-int]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка типа выражения '5 - 3'. Ожидаемый тип: int
+2026-12-22 12:54:53 | DEBUG    | test_parser | Создание парсера для исходного текста: '5 - 3'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 4
+2026-12-22 12:54:53 | DEBUG    | test_parser | Экземпляр парсера успешно создан.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Полученный тип выражения: int
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_expression_result_types[5 - 3-int]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_expression_result_types[5 < 10-bool]: {'source': '5 < 10', 'expected_type': 'bool'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_expression_result_types[5 < 10-bool]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка типа выражения '5 < 10'. Ожидаемый тип: bool
+2026-12-22 12:54:53 | DEBUG    | test_parser | Создание парсера для исходного текста: '5 < 10'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 4
+2026-12-22 12:54:53 | DEBUG    | test_parser | Экземпляр парсера успешно создан.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Полученный тип выражения: bool
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_expression_result_types[5 < 10-bool]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_expression_result_types[2.5 >= 1.5-bool]: {'source': '2.5 >= 1.5', 'expected_type': 'bool'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_expression_result_types[2.5 >= 1.5-bool]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка типа выражения '2.5 >= 1.5'. Ожидаемый тип: bool
+2026-12-22 12:54:53 | DEBUG    | test_parser | Создание парсера для исходного текста: '2.5 >= 1.5'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 4
+2026-12-22 12:54:53 | DEBUG    | test_parser | Экземпляр парсера успешно создан.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Полученный тип выражения: bool
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_expression_result_types[2.5 >= 1.5-bool]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_expression_result_types["abc" == "def"-bool]: {'source': '"abc" == "def"', 'expected_type': 'bool'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_expression_result_types["abc" == "def"-bool]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка типа выражения '"abc" == "def"'. Ожидаемый тип: bool
+2026-12-22 12:54:53 | DEBUG    | test_parser | Создание парсера для исходного текста: '"abc" == "def"'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 4
+2026-12-22 12:54:53 | DEBUG    | test_parser | Экземпляр парсера успешно создан.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Полученный тип выражения: bool
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_expression_result_types["abc" == "def"-bool]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_expression_result_types[(5 < 10)-bool]: {'source': '(5 < 10)', 'expected_type': 'bool'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_expression_result_types[(5 < 10)-bool]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка типа выражения '(5 < 10)'. Ожидаемый тип: bool
+2026-12-22 12:54:53 | DEBUG    | test_parser | Создание парсера для исходного текста: '(5 < 10)'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 6
+2026-12-22 12:54:53 | DEBUG    | test_parser | Экземпляр парсера успешно создан.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Полученный тип выражения: bool
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_expression_result_types[(5 < 10)-bool]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_invalid_expression_types_raise_parser_error[-"hello"]: {'source': '-"hello"'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_invalid_expression_types_raise_parser_error[-"hello"]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка несовместимых типов выражения: '-"hello"'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Создание парсера для исходного текста: '-"hello"'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 3
+2026-12-22 12:54:53 | DEBUG    | test_parser | Экземпляр парсера успешно создан.
+2026-12-22 12:54:53 | INFO     | test_parser | Несовместимость типов обнаружена.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_invalid_expression_types_raise_parser_error[-"hello"]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_invalid_expression_types_raise_parser_error[5 * 2.5]: {'source': '5 * 2.5'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_invalid_expression_types_raise_parser_error[5 * 2.5]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка несовместимых типов выражения: '5 * 2.5'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Создание парсера для исходного текста: '5 * 2.5'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 4
+2026-12-22 12:54:53 | DEBUG    | test_parser | Экземпляр парсера успешно создан.
+2026-12-22 12:54:53 | INFO     | test_parser | Несовместимость типов обнаружена.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_invalid_expression_types_raise_parser_error[5 * 2.5]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_invalid_expression_types_raise_parser_error[5 * "hello"]: {'source': '5 * "hello"'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_invalid_expression_types_raise_parser_error[5 * "hello"]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка несовместимых типов выражения: '5 * "hello"'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Создание парсера для исходного текста: '5 * "hello"'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 4
+2026-12-22 12:54:53 | DEBUG    | test_parser | Экземпляр парсера успешно создан.
+2026-12-22 12:54:53 | INFO     | test_parser | Несовместимость типов обнаружена.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_invalid_expression_types_raise_parser_error[5 * "hello"]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_invalid_expression_types_raise_parser_error[5 + 2.5]: {'source': '5 + 2.5'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_invalid_expression_types_raise_parser_error[5 + 2.5]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка несовместимых типов выражения: '5 + 2.5'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Создание парсера для исходного текста: '5 + 2.5'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 4
+2026-12-22 12:54:53 | DEBUG    | test_parser | Экземпляр парсера успешно создан.
+2026-12-22 12:54:53 | INFO     | test_parser | Несовместимость типов обнаружена.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_invalid_expression_types_raise_parser_error[5 + 2.5]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_invalid_expression_types_raise_parser_error["hello" + "world"]: {'source': '"hello" + "world"'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_invalid_expression_types_raise_parser_error["hello" + "world"]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка несовместимых типов выражения: '"hello" + "world"'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Создание парсера для исходного текста: '"hello" + "world"'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 4
+2026-12-22 12:54:53 | DEBUG    | test_parser | Экземпляр парсера успешно создан.
+2026-12-22 12:54:53 | INFO     | test_parser | Несовместимость типов обнаружена.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_invalid_expression_types_raise_parser_error["hello" + "world"]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_invalid_expression_types_raise_parser_error[5 == 2.5]: {'source': '5 == 2.5'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_invalid_expression_types_raise_parser_error[5 == 2.5]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка несовместимых типов выражения: '5 == 2.5'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Создание парсера для исходного текста: '5 == 2.5'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 4
+2026-12-22 12:54:53 | DEBUG    | test_parser | Экземпляр парсера успешно создан.
+2026-12-22 12:54:53 | INFO     | test_parser | Несовместимость типов обнаружена.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_invalid_expression_types_raise_parser_error[5 == 2.5]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_invalid_expression_types_raise_parser_error[not 5]: {'source': 'not 5'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_invalid_expression_types_raise_parser_error[not 5]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка несовместимых типов выражения: 'not 5'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Создание парсера для исходного текста: 'not 5'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 3
+2026-12-22 12:54:53 | DEBUG    | test_parser | Экземпляр парсера успешно создан.
+2026-12-22 12:54:53 | INFO     | test_parser | Несовместимость типов обнаружена.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_invalid_expression_types_raise_parser_error[not 5]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_invalid_expression_types_raise_parser_error[not "hello"]: {'source': 'not "hello"'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_invalid_expression_types_raise_parser_error[not "hello"]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка несовместимых типов выражения: 'not "hello"'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Создание парсера для исходного текста: 'not "hello"'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 3
+2026-12-22 12:54:53 | DEBUG    | test_parser | Экземпляр парсера успешно создан.
+2026-12-22 12:54:53 | INFO     | test_parser | Несовместимость типов обнаружена.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_invalid_expression_types_raise_parser_error[not "hello"]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_expression_poliz_command_order[a + 10 * 2-expected_commands0]: {'source': 'a + 10 * 2', 'expected_commands': [<Command.MUL: 3>, <Command.ADD: 1>]}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_expression_poliz_command_order[a + 10 * 2-expected_commands0]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка порядка команд ПОЛИЗа: 'a + 10 * 2'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Создание парсера для исходного текста: 'a + 10 * 2'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Добавление инициализированного идентификатора: a
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 6
+2026-12-22 12:54:53 | DEBUG    | test_parser | Экземпляр парсера успешно создан.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Ожидаемые команды: [<Command.MUL: 3>, <Command.ADD: 1>]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Фактические команды: [<Command.MUL: 3>, <Command.ADD: 1>]
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_expression_poliz_command_order[a + 10 * 2-expected_commands0]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_expression_poliz_command_order[a - 10 - 2-expected_commands1]: {'source': 'a - 10 - 2', 'expected_commands': [<Command.SUB: 2>, <Command.SUB: 2>]}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_expression_poliz_command_order[a - 10 - 2-expected_commands1]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка порядка команд ПОЛИЗа: 'a - 10 - 2'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Создание парсера для исходного текста: 'a - 10 - 2'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Добавление инициализированного идентификатора: a
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 6
+2026-12-22 12:54:53 | DEBUG    | test_parser | Экземпляр парсера успешно создан.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Ожидаемые команды: [<Command.SUB: 2>, <Command.SUB: 2>]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Фактические команды: [<Command.SUB: 2>, <Command.SUB: 2>]
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_expression_poliz_command_order[a - 10 - 2-expected_commands1]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_expression_poliz_command_order[a < 10 and not (a == 5)-expected_commands2]: {'source': 'a < 10 and not (a == 5)', 'expected_commands': [<Command.CMPL: 10>, <Command.CMPE: 8>, <Command.NOT: 7>, <Command.AND: 5>]}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_expression_poliz_command_order[a < 10 and not (a == 5)-expected_commands2]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка порядка команд ПОЛИЗа: 'a < 10 and not (a == 5)'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Создание парсера для исходного текста: 'a < 10 and not (a == 5)'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Добавление инициализированного идентификатора: a
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 11
+2026-12-22 12:54:53 | DEBUG    | test_parser | Экземпляр парсера успешно создан.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Ожидаемые команды: [<Command.CMPL: 10>, <Command.CMPE: 8>, <Command.NOT: 7>, <Command.AND: 5>]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Фактические команды: [<Command.CMPL: 10>, <Command.CMPE: 8>, <Command.NOT: 7>, <Command.AND: 5>]
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_expression_poliz_command_order[a < 10 and not (a == 5)-expected_commands2]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_expression_poliz_command_order[a < 10 or a > 20 and a <> 15-expected_commands3]: {'source': 'a < 10 or a > 20 and a <> 15', 'expected_commands': [<Command.CMPL: 10>, <Command.CMPG: 12>, <Command.CMPNE: 9>, <Command.AND: 5>, <Command.OR: 6>]}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_expression_poliz_command_order[a < 10 or a > 20 and a <> 15-expected_commands3]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка порядка команд ПОЛИЗа: 'a < 10 or a > 20 and a <> 15'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Создание парсера для исходного текста: 'a < 10 or a > 20 and a <> 15'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Добавление инициализированного идентификатора: a
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 12
+2026-12-22 12:54:53 | DEBUG    | test_parser | Экземпляр парсера успешно создан.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Ожидаемые команды: [<Command.CMPL: 10>, <Command.CMPG: 12>, <Command.CMPNE: 9>, <Command.AND: 5>, <Command.OR: 6>]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Фактические команды: [<Command.CMPL: 10>, <Command.CMPG: 12>, <Command.CMPNE: 9>, <Command.AND: 5>, <Command.OR: 6>]
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_expression_poliz_command_order[a < 10 or a > 20 and a <> 15-expected_commands3]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_expression_poliz_command_order[a * -5 + 3-expected_commands4]: {'source': 'a * -5 + 3', 'expected_commands': [<Command.NEG: 18>, <Command.MUL: 3>, <Command.ADD: 1>]}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_expression_poliz_command_order[a * -5 + 3-expected_commands4]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка порядка команд ПОЛИЗа: 'a * -5 + 3'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Создание парсера для исходного текста: 'a * -5 + 3'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Добавление инициализированного идентификатора: a
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 7
+2026-12-22 12:54:53 | DEBUG    | test_parser | Экземпляр парсера успешно создан.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Ожидаемые команды: [<Command.NEG: 18>, <Command.MUL: 3>, <Command.ADD: 1>]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Фактические команды: [<Command.NEG: 18>, <Command.MUL: 3>, <Command.ADD: 1>]
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_expression_poliz_command_order[a * -5 + 3-expected_commands4]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_parser_uses_poliz_generator_spy
+2026-12-22 12:54:53 | DEBUG    | test_parser | Создание spy для метода write_cmd.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Создание парсера для исходного текста: '1 + 2 * 3'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 6
+2026-12-22 12:54:53 | DEBUG    | test_parser | Экземпляр парсера успешно создан.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Spy перехватил write_cmd: command=3, line=1, column=7
+2026-12-22 12:54:53 | DEBUG    | test_parser | Spy перехватил write_cmd: command=1, line=1, column=3
+2026-12-22 12:54:53 | DEBUG    | test_parser | Перехваченные вызовы: [(<Command.MUL: 3>, 1, 7), (<Command.ADD: 1>, 1, 3)]
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_parser_uses_poliz_generator_spy
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_parser_accepts_identifier_through_table_stub
+2026-12-22 12:54:53 | DEBUG    | test_parser | Создание stub таблицы идентификаторов.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Stub получил запрос lookup('item').
+2026-12-22 12:54:53 | DEBUG    | test_parser | Результат parse_primary: int
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_parser_accepts_identifier_through_table_stub
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_uninitialized_identifier_is_rejected
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка использования неинициализированного идентификатора.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Создание парсера для исходного текста: 'a'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 2
+2026-12-22 12:54:53 | DEBUG    | test_parser | Экземпляр парсера успешно создан.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_uninitialized_identifier_is_rejected
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_semantic_errors_are_reported[int x = 12.5;-ParserError]: {'source': 'int x = 12.5;', 'expected_error': <class 'parser.errors.ParserError'>}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_semantic_errors_are_reported[int x = 12.5;-ParserError]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка семантической ошибки. Программа: 'int x = 12.5;'. Ошибка: ParserError
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'int x = 12.5;'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 6
+2026-12-22 12:54:53 | ERROR    | test_parser | Ошибка при выполнении анализа программы.
+Traceback (most recent call last):
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\test_parser.py", line 129, in parse
+    result = parser.parse_program()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 121, in parse_program
+    self.parse_statement_list()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 146, in parse_statement_list
+    self.parse_statement()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 162, in parse_statement
+    self.parse_declaration()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 194, in parse_declaration
+    self.parse_variable_declaration()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 510, in parse_variable_declaration
+    raise ParserError(
+    ...<3 lines>...
+    )
+parser.errors.ParserError: Синтаксическая ошибка: Нельзя присвоить значение float переменной int (строка 1, столбец 5)
+2026-12-22 12:54:53 | INFO     | test_parser | Ожидаемая семантическая ошибка обнаружена.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_semantic_errors_are_reported[int x = 12.5;-ParserError]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_semantic_errors_are_reported[float x = "hello";-ParserError]: {'source': 'float x = "hello";', 'expected_error': <class 'parser.errors.ParserError'>}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_semantic_errors_are_reported[float x = "hello";-ParserError]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка семантической ошибки. Программа: 'float x = "hello";'. Ошибка: ParserError
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'float x = "hello";'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 6
+2026-12-22 12:54:53 | ERROR    | test_parser | Ошибка при выполнении анализа программы.
+Traceback (most recent call last):
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\test_parser.py", line 129, in parse
+    result = parser.parse_program()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 121, in parse_program
+    self.parse_statement_list()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 146, in parse_statement_list
+    self.parse_statement()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 162, in parse_statement
+    self.parse_declaration()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 194, in parse_declaration
+    self.parse_variable_declaration()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 523, in parse_variable_declaration
+    raise ParserError(
+    ...<4 lines>...
+    )
+parser.errors.ParserError: Синтаксическая ошибка: Несовместимые типы при объявлении: float и string (строка 1, столбец 7)
+2026-12-22 12:54:53 | INFO     | test_parser | Ожидаемая семантическая ошибка обнаружена.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_semantic_errors_are_reported[float x = "hello";-ParserError]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_semantic_errors_are_reported[string x = 100;-ParserError]: {'source': 'string x = 100;', 'expected_error': <class 'parser.errors.ParserError'>}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_semantic_errors_are_reported[string x = 100;-ParserError]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка семантической ошибки. Программа: 'string x = 100;'. Ошибка: ParserError
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'string x = 100;'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 6
+2026-12-22 12:54:53 | ERROR    | test_parser | Ошибка при выполнении анализа программы.
+Traceback (most recent call last):
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\test_parser.py", line 129, in parse
+    result = parser.parse_program()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 121, in parse_program
+    self.parse_statement_list()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 146, in parse_statement_list
+    self.parse_statement()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 162, in parse_statement
+    self.parse_declaration()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 194, in parse_declaration
+    self.parse_variable_declaration()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 523, in parse_variable_declaration
+    raise ParserError(
+    ...<4 lines>...
+    )
+parser.errors.ParserError: Синтаксическая ошибка: Несовместимые типы при объявлении: string и int (строка 1, столбец 8)
+2026-12-22 12:54:53 | INFO     | test_parser | Ожидаемая семантическая ошибка обнаружена.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_semantic_errors_are_reported[string x = 100;-ParserError]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_semantic_errors_are_reported[int x = 10; x = "hello";-ParserError]: {'source': 'int x = 10; x = "hello";', 'expected_error': <class 'parser.errors.ParserError'>}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_semantic_errors_are_reported[int x = 10; x = "hello";-ParserError]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка семантической ошибки. Программа: 'int x = 10; x = "hello";'. Ошибка: ParserError
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'int x = 10; x = "hello";'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 10
+2026-12-22 12:54:53 | ERROR    | test_parser | Ошибка при выполнении анализа программы.
+Traceback (most recent call last):
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\test_parser.py", line 129, in parse
+    result = parser.parse_program()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 121, in parse_program
+    self.parse_statement_list()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 146, in parse_statement_list
+    self.parse_statement()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 180, in parse_statement
+    self.parse_assignment()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 453, in parse_assignment
+    raise ParserError(
+    ...<4 lines>...
+    )
+parser.errors.ParserError: Синтаксическая ошибка: Несовместимые типы при присваивании: int и string (строка 1, столбец 13)
+2026-12-22 12:54:53 | INFO     | test_parser | Ожидаемая семантическая ошибка обнаружена.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_semantic_errors_are_reported[int x = 10; x = "hello";-ParserError]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_semantic_errors_are_reported[int x = 10; x = 12.5;-ParserError]: {'source': 'int x = 10; x = 12.5;', 'expected_error': <class 'parser.errors.ParserError'>}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_semantic_errors_are_reported[int x = 10; x = 12.5;-ParserError]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка семантической ошибки. Программа: 'int x = 10; x = 12.5;'. Ошибка: ParserError
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'int x = 10; x = 12.5;'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 10
+2026-12-22 12:54:53 | ERROR    | test_parser | Ошибка при выполнении анализа программы.
+Traceback (most recent call last):
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\test_parser.py", line 129, in parse
+    result = parser.parse_program()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 121, in parse_program
+    self.parse_statement_list()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 146, in parse_statement_list
+    self.parse_statement()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 180, in parse_statement
+    self.parse_assignment()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 440, in parse_assignment
+    raise ParserError(
+    ...<3 lines>...
+    )
+parser.errors.ParserError: Синтаксическая ошибка: Нельзя присвоить значение float переменной int (строка 1, столбец 13)
+2026-12-22 12:54:53 | INFO     | test_parser | Ожидаемая семантическая ошибка обнаружена.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_semantic_errors_are_reported[int x = 10; x = 12.5;-ParserError]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_semantic_errors_are_reported[const x = 10; x = 20;-ParserError]: {'source': 'const x = 10; x = 20;', 'expected_error': <class 'parser.errors.ParserError'>}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_semantic_errors_are_reported[const x = 10; x = 20;-ParserError]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка семантической ошибки. Программа: 'const x = 10; x = 20;'. Ошибка: ParserError
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'const x = 10; x = 20;'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 10
+2026-12-22 12:54:53 | ERROR    | test_parser | Ошибка при выполнении анализа программы.
+Traceback (most recent call last):
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\test_parser.py", line 129, in parse
+    result = parser.parse_program()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 121, in parse_program
+    self.parse_statement_list()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 146, in parse_statement_list
+    self.parse_statement()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 180, in parse_statement
+    self.parse_assignment()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 421, in parse_assignment
+    raise ParserError(
+    ...<3 lines>...
+    )
+parser.errors.ParserError: Синтаксическая ошибка: Нельзя изменять константу 'x' (строка 1, столбец 15)
+2026-12-22 12:54:53 | INFO     | test_parser | Ожидаемая семантическая ошибка обнаружена.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_semantic_errors_are_reported[const x = 10; x = 20;-ParserError]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_semantic_errors_are_reported[const x = 10; input(x);-ParserError]: {'source': 'const x = 10; input(x);', 'expected_error': <class 'parser.errors.ParserError'>}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_semantic_errors_are_reported[const x = 10; input(x);-ParserError]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка семантической ошибки. Программа: 'const x = 10; input(x);'. Ошибка: ParserError
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'const x = 10; input(x);'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 11
+2026-12-22 12:54:53 | ERROR    | test_parser | Ошибка при выполнении анализа программы.
+Traceback (most recent call last):
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\test_parser.py", line 129, in parse
+    result = parser.parse_program()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 121, in parse_program
+    self.parse_statement_list()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 146, in parse_statement_list
+    self.parse_statement()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 171, in parse_statement
+    self.parse_read_statement()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 341, in parse_read_statement
+    raise ParserError(
+    ...<3 lines>...
+    )
+parser.errors.ParserError: Синтаксическая ошибка: Нельзя изменять константу 'x' (строка 1, столбец 21)
+2026-12-22 12:54:53 | INFO     | test_parser | Ожидаемая семантическая ошибка обнаружена.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_semantic_errors_are_reported[const x = 10; input(x);-ParserError]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_semantic_errors_are_reported[int x; print(x);-ParserError]: {'source': 'int x; print(x);', 'expected_error': <class 'parser.errors.ParserError'>}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_semantic_errors_are_reported[int x; print(x);-ParserError]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка семантической ошибки. Программа: 'int x; print(x);'. Ошибка: ParserError
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'int x; print(x);'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 9
+2026-12-22 12:54:53 | ERROR    | test_parser | Ошибка при выполнении анализа программы.
+Traceback (most recent call last):
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\test_parser.py", line 129, in parse
+    result = parser.parse_program()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 121, in parse_program
+    self.parse_statement_list()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 146, in parse_statement_list
+    self.parse_statement()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 174, in parse_statement
+    self.parse_write_statement()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 374, in parse_write_statement
+    self.parse_expression()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 857, in parse_expression
+    result_type = self.parse_and_expression()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 830, in parse_and_expression
+    result_type = self.parse_not_expression()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 826, in parse_not_expression
+    return self.parse_comparison()
+           ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 770, in parse_comparison
+    result_type = self.parse_additive()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 740, in parse_additive
+    result_type = self.parse_term()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 708, in parse_term
+    result_type = self.parse_unary()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 704, in parse_unary
+    return self.parse_primary()
+           ~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 617, in parse_primary
+    raise ParserError(
+    ...<3 lines>...
+    )
+parser.errors.ParserError: Синтаксическая ошибка: Переменная 'x' не инициализирована (строка 1, столбец 14)
+2026-12-22 12:54:53 | INFO     | test_parser | Ожидаемая семантическая ошибка обнаружена.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_semantic_errors_are_reported[int x; print(x);-ParserError]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_semantic_errors_are_reported[int x = 10; if (x) { print(x); }-ParserError]: {'source': 'int x = 10; if (x) { print(x); }', 'expected_error': <class 'parser.errors.ParserError'>}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_semantic_errors_are_reported[int x = 10; if (x) { print(x); }-ParserError]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка семантической ошибки. Программа: 'int x = 10; if (x) { print(x); }'. Ошибка: ParserError
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'int x = 10; if (x) { print(x); }'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 17
+2026-12-22 12:54:53 | ERROR    | test_parser | Ошибка при выполнении анализа программы.
+Traceback (most recent call last):
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\test_parser.py", line 129, in parse
+    result = parser.parse_program()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 121, in parse_program
+    self.parse_statement_list()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 146, in parse_statement_list
+    self.parse_statement()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 165, in parse_statement
+    self.parse_if_statement()
+    ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 207, in parse_if_statement
+    raise ParserError(
+    ...<3 lines>...
+    )
+parser.errors.ParserError: Синтаксическая ошибка: Условие if должно иметь тип bool (строка 1, столбец 17)
+2026-12-22 12:54:53 | INFO     | test_parser | Ожидаемая семантическая ошибка обнаружена.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_semantic_errors_are_reported[int x = 10; if (x) { print(x); }-ParserError]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_semantic_errors_are_reported[int x = 10; while (x) { x = x - 1; }-ParserError]: {'source': 'int x = 10; while (x) { x = x - 1; }', 'expected_error': <class 'parser.errors.ParserError'>}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_semantic_errors_are_reported[int x = 10; while (x) { x = x - 1; }-ParserError]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка семантической ошибки. Программа: 'int x = 10; while (x) { x = x - 1; }'. Ошибка: ParserError
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'int x = 10; while (x) { x = x - 1; }'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 18
+2026-12-22 12:54:53 | ERROR    | test_parser | Ошибка при выполнении анализа программы.
+Traceback (most recent call last):
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\test_parser.py", line 129, in parse
+    result = parser.parse_program()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 121, in parse_program
+    self.parse_statement_list()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 146, in parse_statement_list
+    self.parse_statement()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 168, in parse_statement
+    self.parse_while_statement()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 287, in parse_while_statement
+    raise ParserError(
+    ...<3 lines>...
+    )
+parser.errors.ParserError: Синтаксическая ошибка: Условие while должно иметь тип bool (строка 1, столбец 20)
+2026-12-22 12:54:53 | INFO     | test_parser | Ожидаемая семантическая ошибка обнаружена.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_semantic_errors_are_reported[int x = 10; while (x) { x = x - 1; }-ParserError]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_semantic_errors_are_reported[int x = 10; int x = 20;-DuplicateIdentifierError]: {'source': 'int x = 10; int x = 20;', 'expected_error': <class 'identifiers.identifier_table.DuplicateIdentifierError'>}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_semantic_errors_are_reported[int x = 10; int x = 20;-DuplicateIdentifierError]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка семантической ошибки. Программа: 'int x = 10; int x = 20;'. Ошибка: DuplicateIdentifierError
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'int x = 10; int x = 20;'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 11
+2026-12-22 12:54:53 | ERROR    | test_parser | Ошибка при выполнении анализа программы.
+Traceback (most recent call last):
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\test_parser.py", line 129, in parse
+    result = parser.parse_program()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 121, in parse_program
+    self.parse_statement_list()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 146, in parse_statement_list
+    self.parse_statement()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 162, in parse_statement
+    self.parse_declaration()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 194, in parse_declaration
+    self.parse_variable_declaration()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 496, in parse_variable_declaration
+    self.identifier_table.insert(identifier)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\identifiers\identifier_table.py", line 142, in insert
+    raise DuplicateIdentifierError(
+    ...<2 lines>...
+    )
+identifiers.identifier_table.DuplicateIdentifierError: Идентификатор 'x' уже объявлен в этой области
+2026-12-22 12:54:53 | INFO     | test_parser | Ожидаемая семантическая ошибка обнаружена.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_semantic_errors_are_reported[int x = 10; int x = 20;-DuplicateIdentifierError]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_valid_semantic_programs_are_accepted[int x = 10; { int y = 20; x = 30; }]: {'source': 'int x = 10; { int y = 20; x = 30; }'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_valid_semantic_programs_are_accepted[int x = 10; { int y = 20; x = 30; }]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка семантически корректной программы: 'int x = 10; { int y = 20; x = 30; }'
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'int x = 10; { int y = 20; x = 30; }'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 17
+2026-12-22 12:54:53 | INFO     | test_parser | Анализ программы завершён успешно.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_valid_semantic_programs_are_accepted[int x = 10; { int y = 20; x = 30; }]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_valid_semantic_programs_are_accepted[int x = 10; { int x = 20; x = 30; } x = 40;]: {'source': 'int x = 10; { int x = 20; x = 30; } x = 40;'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_valid_semantic_programs_are_accepted[int x = 10; { int x = 20; x = 30; } x = 40;]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка семантически корректной программы: 'int x = 10; { int x = 20; x = 30; } x = 40;'
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'int x = 10; { int x = 20; x = 30; } x = 40;'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 21
+2026-12-22 12:54:53 | INFO     | test_parser | Анализ программы завершён успешно.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_valid_semantic_programs_are_accepted[int x = 10; { int x = 20; x = 30; } x = 40;]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_valid_semantic_programs_are_accepted[int x = 10; { int x = 20; }]: {'source': 'int x = 10; { int x = 20; }'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_valid_semantic_programs_are_accepted[int x = 10; { int x = 20; }]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка семантически корректной программы: 'int x = 10; { int x = 20; }'
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'int x = 10; { int x = 20; }'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 13
+2026-12-22 12:54:53 | INFO     | test_parser | Анализ программы завершён успешно.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_valid_semantic_programs_are_accepted[int x = 10; { int x = 20; }]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_valid_semantic_programs_are_accepted[int x; input(x); print(x);]: {'source': 'int x; input(x); print(x);'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_valid_semantic_programs_are_accepted[int x; input(x); print(x);]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка семантически корректной программы: 'int x; input(x); print(x);'
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'int x; input(x); print(x);'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 14
+2026-12-22 12:54:53 | INFO     | test_parser | Анализ программы завершён успешно.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_valid_semantic_programs_are_accepted[int x; input(x); print(x);]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_valid_semantic_programs_are_accepted[int x = 10; if (x > 5) { print(x); }]: {'source': 'int x = 10; if (x > 5) { print(x); }'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_valid_semantic_programs_are_accepted[int x = 10; if (x > 5) { print(x); }]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка семантически корректной программы: 'int x = 10; if (x > 5) { print(x); }'
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'int x = 10; if (x > 5) { print(x); }'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 19
+2026-12-22 12:54:53 | INFO     | test_parser | Анализ программы завершён успешно.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_valid_semantic_programs_are_accepted[int x = 10; if (x > 5) { print(x); }]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_valid_semantic_programs_are_accepted[int x = 10; while (x > 0) { x = x - 1; }]: {'source': 'int x = 10; while (x > 0) { x = x - 1; }'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_valid_semantic_programs_are_accepted[int x = 10; while (x > 0) { x = x - 1; }]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка семантически корректной программы: 'int x = 10; while (x > 0) { x = x - 1; }'
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'int x = 10; while (x > 0) { x = x - 1; }'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 20
+2026-12-22 12:54:53 | INFO     | test_parser | Анализ программы завершён успешно.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_valid_semantic_programs_are_accepted[int x = 10; while (x > 0) { x = x - 1; }]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_inner_variable_is_not_visible_after_block
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка видимости переменной после завершения блока.
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: '{ int y = 20; } y = 30;'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 12
+2026-12-22 12:54:53 | ERROR    | test_parser | Ошибка при выполнении анализа программы.
+Traceback (most recent call last):
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\test_parser.py", line 129, in parse
+    result = parser.parse_program()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 121, in parse_program
+    self.parse_statement_list()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 146, in parse_statement_list
+    self.parse_statement()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 180, in parse_statement
+    self.parse_assignment()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 418, in parse_assignment
+    identifier = self.identifier_table.lookup(token.lexeme)
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\identifiers\identifier_table.py", line 187, in lookup
+    raise UndefinedIdentifierError(
+        f"Идентификатор '{name}' не объявлен"
+    )
+identifiers.identifier_table.UndefinedIdentifierError: Идентификатор 'y' не объявлен
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_inner_variable_is_not_visible_after_block
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_read_statement_initializes_identifier
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка инициализации переменной оператором input.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Создание парсера для исходного текста: 'int x; input(x);'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 9
+2026-12-22 12:54:53 | DEBUG    | test_parser | Экземпляр парсера успешно создан.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_read_statement_initializes_identifier
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_assignment_initializes_identifier
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка инициализации переменной через присваивание.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Создание парсера для исходного текста: 'a = 10;'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 5
+2026-12-22 12:54:53 | DEBUG    | test_parser | Экземпляр парсера успешно создан.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_assignment_initializes_identifier
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_statement_poliz_commands[int a = 10; a = 20;-expected_commands0]: {'source': 'int a = 10; a = 20;', 'expected_commands': [<Command.SET: 0>, <Command.SET: 0>]}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_statement_poliz_commands[int a = 10; a = 20;-expected_commands0]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка команд операторов ПОЛИЗа: 'int a = 10; a = 20;'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Ожидаемые команды: [<Command.SET: 0>, <Command.SET: 0>]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Фактические команды: [<Command.SET: 0>, <Command.SET: 0>]
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_statement_poliz_commands[int a = 10; a = 20;-expected_commands0]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_statement_poliz_commands[int a; input(a); print(a);-expected_commands1]: {'source': 'int a; input(a); print(a);', 'expected_commands': [<Command.READ: 16>, <Command.PRINT_VALUE: 19>, <Command.PRINT_END: 20>]}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_statement_poliz_commands[int a; input(a); print(a);-expected_commands1]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка команд операторов ПОЛИЗа: 'int a; input(a); print(a);'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Ожидаемые команды: [<Command.READ: 16>, <Command.PRINT_VALUE: 19>, <Command.PRINT_END: 20>]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Фактические команды: [<Command.READ: 16>, <Command.PRINT_VALUE: 19>, <Command.PRINT_END: 20>]
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_statement_poliz_commands[int a; input(a); print(a);-expected_commands1]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_statement_poliz_commands[int a = 10; float b = 2.5; string c = "hello"; print(a); print(b); print(c);-expected_commands2]: {'source': 'int a = 10; float b = 2.5; string c = "hello"; print(a); print(b); print(c);', 'expected_commands': [<Command.SET: 0>, <Command.SET: 0>, <Command.SET: 0>, <Command.PRINT_VALUE: 19>, <Command.PRINT_END: 20>, <Command.PRINT_VALUE: 19>, <Command.PRINT_END: 20>, <Command.PRINT_VALUE: 19>, <Command.PRINT_END: 20>]}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_statement_poliz_commands[int a = 10; float b = 2.5; string c = "hello"; print(a); print(b); print(c);-expected_commands2]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка команд операторов ПОЛИЗа: 'int a = 10; float b = 2.5; string c = "hello"; print(a); print(b); print(c);'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Ожидаемые команды: [<Command.SET: 0>, <Command.SET: 0>, <Command.SET: 0>, <Command.PRINT_VALUE: 19>, <Command.PRINT_END: 20>, <Command.PRINT_VALUE: 19>, <Command.PRINT_END: 20>, <Command.PRINT_VALUE: 19>, <Command.PRINT_END: 20>]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Фактические команды: [<Command.SET: 0>, <Command.SET: 0>, <Command.SET: 0>, <Command.PRINT_VALUE: 19>, <Command.PRINT_END: 20>, <Command.PRINT_VALUE: 19>, <Command.PRINT_END: 20>, <Command.PRINT_VALUE: 19>, <Command.PRINT_END: 20>]
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_statement_poliz_commands[int a = 10; float b = 2.5; string c = "hello"; print(a); print(b); print(c);-expected_commands2]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_control_flow_generates_valid_jump_targets[int a = 10; if (a > 5) { a = 20; }]: {'source': 'int a = 10; if (a > 5) { a = 20; }'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_control_flow_generates_valid_jump_targets[int a = 10; if (a > 5) { a = 20; }]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка адресов переходов ПОЛИЗа: 'int a = 10; if (a > 5) { a = 20; }'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Найден переход 15 на позиции 6.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_control_flow_generates_valid_jump_targets[int a = 10; if (a > 5) { a = 20; }]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_control_flow_generates_valid_jump_targets[int a = 10; if (a > 5) { a = 20; } else { a = 30; }]: {'source': 'int a = 10; if (a > 5) { a = 20; } else { a = 30; }'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_control_flow_generates_valid_jump_targets[int a = 10; if (a > 5) { a = 20; } else { a = 30; }]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка адресов переходов ПОЛИЗа: 'int a = 10; if (a > 5) { a = 20; } else { a = 30; }'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Найден переход 15 на позиции 6.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Найден переход 14 на позиции 11.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_control_flow_generates_valid_jump_targets[int a = 10; if (a > 5) { a = 20; } else { a = 30; }]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_control_flow_generates_valid_jump_targets[int a = 10; while (a > 0) { a = a - 1; }]: {'source': 'int a = 10; while (a > 0) { a = a - 1; }'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_control_flow_generates_valid_jump_targets[int a = 10; while (a > 0) { a = a - 1; }]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка адресов переходов ПОЛИЗа: 'int a = 10; while (a > 0) { a = a - 1; }'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Найден переход 15 на позиции 6.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Найден переход 14 на позиции 13.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_control_flow_generates_valid_jump_targets[int a = 10; while (a > 0) { a = a - 1; }]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_control_flow_generates_valid_jump_targets[int a = 10; while (a > 0) { if (a > 5) { a = a - 1; } else { a = 0; } }]: {'source': 'int a = 10; while (a > 0) { if (a > 5) { a = a - 1; } else { a = 0; } }'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_control_flow_generates_valid_jump_targets[int a = 10; while (a > 0) { if (a > 5) { a = a - 1; } else { a = 0; } }]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка адресов переходов ПОЛИЗа: 'int a = 10; while (a > 0) { if (a > 5) { a = a - 1; } else { a = 0; } }'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Найден переход 15 на позиции 6.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Найден переход 15 на позиции 11.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Найден переход 14 на позиции 18.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Найден переход 14 на позиции 23.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_control_flow_generates_valid_jump_targets[int a = 10; while (a > 0) { if (a > 5) { a = a - 1; } else { a = 0; } }]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | Параметры теста test_parser.py::test_control_flow_generates_valid_jump_targets[int a = 10; if (a > 5) { while (a > 0) { a = a - 1; } }]: {'source': 'int a = 10; if (a > 5) { while (a > 0) { a = a - 1; } }'}
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_control_flow_generates_valid_jump_targets[int a = 10; if (a > 5) { while (a > 0) { a = a - 1; } }]
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка адресов переходов ПОЛИЗа: 'int a = 10; if (a > 5) { while (a > 0) { a = a - 1; } }'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Найден переход 15 на позиции 6.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Найден переход 15 на позиции 11.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Найден переход 14 на позиции 18.
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_control_flow_generates_valid_jump_targets[int a = 10; if (a > 5) { while (a > 0) { a = a - 1; } }]
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_if_else_jump_targets_separate_branches
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка адресов переходов конструкции if-else.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Позиция JZ: 6; позиция JMP: 11
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_if_else_jump_targets_separate_branches
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_while_jump_returns_to_condition
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка обратного перехода цикла while.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Позиция JZ: 6; позиция JMP: 13
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_while_jump_returns_to_condition
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
+2026-12-22 12:54:53 | INFO     | test_parser | НАЧАЛО ТЕСТА: test_parser.py::test_parser_reports_source_location_for_syntax_error
+2026-12-22 12:54:53 | DEBUG    | test_parser | Проверка координат синтаксической ошибки.
+2026-12-22 12:54:53 | INFO     | test_parser | Запуск анализа программы.
+2026-12-22 12:54:53 | DEBUG    | test_parser | Исходный текст программы: 'int value = ;'
+2026-12-22 12:54:53 | DEBUG    | test_parser | Лексический анализ завершён. Токенов: 5
+2026-12-22 12:54:53 | ERROR    | test_parser | Ошибка при выполнении анализа программы.
+Traceback (most recent call last):
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\test_parser.py", line 129, in parse
+    result = parser.parse_program()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 121, in parse_program
+    self.parse_statement_list()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 146, in parse_statement_list
+    self.parse_statement()
+    ~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 162, in parse_statement
+    self.parse_declaration()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 194, in parse_declaration
+    self.parse_variable_declaration()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 506, in parse_variable_declaration
+    expression_type = self.parse_expression()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 857, in parse_expression
+    result_type = self.parse_and_expression()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 830, in parse_and_expression
+    result_type = self.parse_not_expression()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 826, in parse_not_expression
+    return self.parse_comparison()
+           ~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 770, in parse_comparison
+    result_type = self.parse_additive()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 740, in parse_additive
+    result_type = self.parse_term()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 708, in parse_term
+    result_type = self.parse_unary()
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 704, in parse_unary
+    return self.parse_primary()
+           ~~~~~~~~~~~~~~~~~~^^
+  File "C:\dont_system\study\TaMP_NORM\prog_instruments\parser\parser.py", line 674, in parse_primary
+    raise ParserError(
+    ...<3 lines>...
+    )
+parser.errors.ParserError: Синтаксическая ошибка: Ожидалось выражение, получено ';' (строка 1, столбец 13)
+2026-12-22 12:54:53 | DEBUG    | test_parser | Получены координаты ошибки: строка=1, столбец=13
+2026-12-22 12:54:53 | INFO     | test_parser | ЗАВЕРШЕНИЕ ТЕСТА: test_parser.py::test_parser_reports_source_location_for_syntax_error
+2026-12-22 12:54:53 | INFO     | test_parser | ======================================================================
